@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/sets.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/sets",
+      "dest": "/api/sets.js"
+    }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/lego-app.html" }
+  ]
+}
